@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"timelinetable-desc": "ٹائم لائن آلہ جدول بݨاؤ",
+	"timelinetable-error-parsestart": "تقریب شروع سمجھݨ وچ خرابی: $1۔",
+	"timelinetable-error-parseend": "تقریب انت سمجھݨ وچ خرابی: $1۔",
+	"timelinetable-error-parseargs": "تقریب تاریخاں سمجھݨ وچ خرابی: $1۔",
+	"timelinetable-error-overlap": "ہک ای لائن تے تقریباں رل ڳئیاں: $1۔",
+	"timelinetable-error-free": "لائن $1 تے اڳلا/پچھلا خالی ویلا بلاک گھنݨ وچ خرابی۔",
+	"timelinetable-error-depth": "گہرائی پیرامیٹر گھنݨ ممکن کائنی۔",
+	"timelinetable-error-hf": "سرخیاں/فوٹر پڑھݨ وچ خرابی: $1=$2۔",
+	"timelinetable-error-negdate": "انت تاریخ شروع تاریخ توں بعد ہووݨی چاہیدی ہے: $1۔"
+}
